@@ -12,5 +12,5 @@ Passes with no trigger character are skipped for speed.
 ## Run
 
 ```bash
-node main.mjs < sample.txt
+node main.ts < sample.txt
 ```
